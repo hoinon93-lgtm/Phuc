@@ -1,0 +1,16 @@
+﻿  quanlicaphe.cpp
+D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(107,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(137,9): error C2660: 'CDanhSachDoUong::XuatDanhSachTheoTrang': function does not take 3 arguments
+      D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(105,23):
+      see declaration of 'CDanhSachDoUong::XuatDanhSachTheoTrang'
+      D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(137,9):
+      while trying to match the argument list '(int, int, int)'
+  
+D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(174,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(196,9): error C2660: 'CDanhSachHoaDon::XuatDanhSachTheoTrang': function does not take 3 arguments
+      D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(172,23):
+      see declaration of 'CDanhSachHoaDon::XuatDanhSachTheoTrang'
+      D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(196,9):
+      while trying to match the argument list '(int, int, int)'
+  
+D:\Lập trình hướng đói tượng\lthdt\quanlicaphe\quanlicaphe\quanlicaphe.cpp(255,12): error C1075: '{': no matching token found
